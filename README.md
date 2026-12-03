@@ -36,11 +36,11 @@ Tropinha
      Lista 5:  03, 10, 17 ok</br>
      Lista 6:  03, 10 ok</br>
      Aula 25:  03 ok</br>
-     Aula 29:  01</br>
-     Lista 9:  01</br>
-     Lista 10: 01</br>
-     Lista 11: 05</br>
-     Lista 12: 07</br>
+     Aula 29:  01ok</br>
+     Lista 9:  01ok</br>
+     Lista 10: 01ok</br>
+     Lista 11: 05ok</br>
+     Lista 12: 07ok</br>
 
 * Isa(Belle)</br>
      Lista 1:  07,08,13 cabei :p</br>

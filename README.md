@@ -10,7 +10,7 @@ Tropinha
      Aula 25:  01 VAPO</br>
      Aula 29:  03 VAPO</br>
      Lista 9:  03 VAPO</br>
-     Lista 10: 01</br>
+     Lista 10: 03</br>
      Lista 11: 03</br>
      Lista 12: 05</br>
 
@@ -38,7 +38,7 @@ Tropinha
      Aula 25:  03 ok</br>
      Aula 29:  01</br>
      Lista 9:  01</br>
-     Lista 10: 03</br>
+     Lista 10: 01</br>
      Lista 11: 05</br>
      Lista 12: 07</br>
 

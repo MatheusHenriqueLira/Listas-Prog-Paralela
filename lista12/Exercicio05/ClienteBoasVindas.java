@@ -6,12 +6,7 @@ import java.io.PrintWriter;
 import java.net.Socket;
 import java.nio.charset.StandardCharsets;
 
-/**
- * Lista 12 - Questão 5
- * Cliente TCP para testar o ServidorBoasVindas.
- * Exibe a mensagem inicial de boas-vindas recebida logo após a conexão
- * e permite enviar mensagens até digitar "sair".
- */
+
 public class ClienteBoasVindas {
 
     private static final String HOST_PADRAO = "localhost";
@@ -29,7 +24,6 @@ public class ClienteBoasVindas {
              BufferedReader teclado = new BufferedReader(
                      new InputStreamReader(System.in, StandardCharsets.UTF_8))) {
 
-            // Recebe e exibe imediatamente a mensagem de boas-vindas enviada pelo servidor
             String mensagemBoasVindas = in.readLine();
             if (mensagemBoasVindas != null) {
                 System.out.println("Servidor: " + mensagemBoasVindas);

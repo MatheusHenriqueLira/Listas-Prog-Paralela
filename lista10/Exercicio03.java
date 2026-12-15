@@ -1,9 +1,6 @@
 import java.util.concurrent.CompletableFuture;
 
-/**
- * Lista 10 - Questão 3
- * Cálculo assíncrono da média final de um aluno utilizando CompletableFuture e thenCombine().
- */
+
 public class Exercicio03 {
 
     private static double calcularMedia(double[] notas) {
@@ -26,7 +23,6 @@ public class Exercicio03 {
         double[] notasProvas = {7.0, 8.0};
         double[] notasTrabalhos = {8.5, 9.5};
 
-        // 1 e 2. Cria e executa os dois CompletableFuture de forma assíncrona
         CompletableFuture<Double> futuroMediaProvas = CompletableFuture.supplyAsync(() -> {
             simularProcessamento(200);
             String thread = Thread.currentThread().getName();
@@ -42,8 +38,6 @@ public class Exercicio03 {
             System.out.println("Operação: Média dos trabalhos | Thread: " + thread + " | Resultado: " + media);
             return media;
         });
-
-        // 3. Combina os dois resultados utilizando thenCombine()
         CompletableFuture<Double> futuroMediaFinal = futuroMediaProvas.thenCombine(
                 futuroMediaTrabalhos,
                 (mediaProvas, mediaTrabalhos) -> {
@@ -54,12 +48,10 @@ public class Exercicio03 {
                 }
         );
 
-        // Aguarda a conclusão e recupera os resultados
         double mediaFinal = futuroMediaFinal.join();
         double mediaProvas = futuroMediaProvas.join();
         double mediaTrabalhos = futuroMediaTrabalhos.join();
 
-        // 4 e 5. Exibe as médias intermediárias e a média final
         System.out.println();
         System.out.println("Média das provas: " + mediaProvas);
         System.out.println("Média dos trabalhos: " + mediaTrabalhos);

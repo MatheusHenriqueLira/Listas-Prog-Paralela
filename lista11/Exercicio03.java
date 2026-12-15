@@ -6,12 +6,7 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 
-/**
- * Lista 11 - Questão 3
- * Comparação entre stream() (sequencial) e parallelStream() (paralelo)
- * no processamento dos números de 1 até 20, incluindo o desafio adicional
- * com Thread.sleep(100).
- */
+
 public class Exercicio03 {
 
     private static void simularPausa() {
@@ -27,9 +22,6 @@ public class Exercicio03 {
                 .boxed()
                 .collect(Collectors.toList());
 
-        // =========================================================
-        // Versão A - Sequencial (stream)
-        // =========================================================
         System.out.println("=== Versão A - Sequencial (stream) ===");
         Set<String> threadsSequencial = ConcurrentHashMap.newKeySet();
         List<Integer> ordemSequencial = Collections.synchronizedList(new ArrayList<>());
@@ -44,9 +36,6 @@ public class Exercicio03 {
         });
         long tempoSequencial = System.currentTimeMillis() - inicioSeq;
 
-        // =========================================================
-        // Versão B - Paralela (parallelStream)
-        // =========================================================
         System.out.println("\n=== Versão B - Paralela (parallelStream) ===");
         Set<String> threadsParalela = ConcurrentHashMap.newKeySet();
         List<Integer> ordemParalela = Collections.synchronizedList(new ArrayList<>());
@@ -61,9 +50,6 @@ public class Exercicio03 {
         });
         long tempoParalelo = System.currentTimeMillis() - inicioPar;
 
-        // =========================================================
-        // Comparação dos resultados
-        // =========================================================
         System.out.println("\n=== Comparação dos Resultados ===");
         System.out.println("1. Threads utilizadas na versão sequencial: " + threadsSequencial);
         System.out.println("2. Threads utilizadas na versão paralela  : " + threadsParalela);
@@ -80,8 +66,5 @@ public class Exercicio03 {
             System.out.printf("Speedup aproximado    : %.2fx%n", speedup);
         }
 
-        // Observação: no parallelStream(), os elementos são divididos entre múltiplas threads
-        // do ForkJoinPool.commonPool, portanto a ordem de saída com forEach() não garante
-        // a mesma ordem da sequência original (1..20).
     }
 }

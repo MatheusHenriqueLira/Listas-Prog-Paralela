@@ -7,11 +7,7 @@ import java.net.ServerSocket;
 import java.net.Socket;
 import java.nio.charset.StandardCharsets;
 
-/**
- * Lista 12 - Questão 5
- * Servidor TCP que envia uma mensagem inicial de boas-vindas assim que
- * a conexão de um cliente é aceita.
- */
+
 public class ServidorBoasVindas {
 
     private static final int PORTA_PADRAO = 5000;
@@ -39,7 +35,6 @@ public class ServidorBoasVindas {
              PrintWriter out = new PrintWriter(
                      new OutputStreamWriter(socket.getOutputStream(), StandardCharsets.UTF_8), true)) {
 
-            // Envia a mensagem inicial de boas-vindas assim que a conexão é aceita
             out.println("Bem-vindo ao servidor! Conexão aceita com sucesso. Digite uma mensagem ou 'sair' para encerrar.");
 
             String mensagem;

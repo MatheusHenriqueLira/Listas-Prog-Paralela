@@ -66,7 +66,7 @@ Tropinha
      Aula 25:  05 vapo faz eras</br>
      Aula 29:  05 tá na mão meu aliado</br>
      Lista 9:  05 esqueça tudo </br>
-     Lista 10: 05</br>
+     Lista 10: 05 esqueça tudo apenas</br>
      Lista 11: -</br>
      Lista 12: 02, 09</br>
 

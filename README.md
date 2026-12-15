@@ -10,9 +10,9 @@ Tropinha
      Aula 25:  01 VAPO</br>
      Aula 29:  03 VAPO</br>
      Lista 9:  03 VAPO</br>
-     Lista 10: 03</br>
-     Lista 11: 03</br>
-     Lista 12: 05</br>
+     Lista 10: 03 VAPO</br>
+     Lista 11: 03 VAPO</br>
+     Lista 12: 05 VAPO</br>
 
 * Manu</br>
      Lista 1:  03,04,14 FEITO:) 💚 </br>

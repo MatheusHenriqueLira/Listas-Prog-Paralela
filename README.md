@@ -68,7 +68,7 @@ Tropinha
      Lista 9:  05 esqueça tudo </br>
      Lista 10: 05 esqueça tudo apenas</br>
      Lista 11: -</br>
-     Lista 12: 02, 09</br>
+     Lista 12: 02, 09 esqueça tudo apenas esqueça</br>
 
 * Ranny</br>
      Lista 1:  11,16,18 VAPO</br>
